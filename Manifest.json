@@ -1,0 +1,10 @@
+{
+  "name": "Reboot Launcher",
+  "short_name": "Reboot",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "icons": []
+}
